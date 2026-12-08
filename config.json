@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "reimplemented",
+  "action_type": "node",
+  "upstream": {
+    "repository": "dflook/tofu-fmt-check",
+    "synced_tag": "v3.1.3",
+    "synced_commit": "217f229e54c371781fe9ab1939d76e3448624a5f",
+    "archived": false
+  }
+}
